@@ -1,0 +1,4 @@
+interface:
+  display_name: "NuevoNote Setup"
+  short_description: "Connect and verify NuevoNote MCP access"
+  default_prompt: "Set up NuevoNote MCP in my current AI agent and verify my workspace access."
