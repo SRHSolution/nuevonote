@@ -1,4 +1,10 @@
-# Cursor Agent CLI
+# Cursor
+
+For the Cursor editor, the user can open this one-click install link; it adds `nuevonote` with the endpoint below (sign in afterwards from Cursor's MCP settings):
+
+https://cursor.com/install-mcp?name=nuevonote&config=eyJ1cmwiOiJodHRwczovL21jcC5udWV2b25vdGUuY29tIn0%3D
+
+## Cursor Agent CLI
 
 Detect `agent` or `cursor-agent` and use the actual installed executable. Check `--version` and `mcp --help`. User settings normally live at `~/.cursor/mcp.json` (Windows: `%USERPROFILE%/.cursor/mcp.json`). Merge this entry into the existing `mcpServers` object:
 

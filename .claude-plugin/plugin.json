@@ -1,0 +1,26 @@
+{
+  "name": "nuevonote",
+  "version": "1.0.0",
+  "description": "Find, read, create and edit your NuevoNote documents from Claude Code. Adds the NuevoNote remote MCP server (OAuth sign-in, no API keys) and the nuevonote-setup skill that verifies the connection.",
+  "author": {
+    "name": "NuevoNote",
+    "url": "https://nuevonote.com"
+  },
+  "homepage": "https://nuevonote.com/mcp",
+  "privacyPolicyUrl": "https://nuevonote.com/privacy",
+  "repository": "https://github.com/SRHSolution/nuevonote",
+  "keywords": [
+    "nuevonote",
+    "mcp",
+    "documents",
+    "notes",
+    "oauth"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "mcpServers": {
+    "nuevonote": {
+      "type": "http",
+      "url": "https://mcp.nuevonote.com"
+    }
+  }
+}
